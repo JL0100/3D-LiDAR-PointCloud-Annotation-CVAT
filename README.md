@@ -21,4 +21,4 @@ Repository Contents
 
 • Sample Output.png — Multi-viewport CVAT 3D annotation screenshot showing orientation arrows and orthogonal alignment.
 • meta.json & key_id_map.json — Class schema and object tracking ID mappings.
-• ds0/ann/000000.pcd.json – 000005.pcd.json — Exported 3D cuboid coordinates, dimensions, and rotation matrices per frame.
+• annotations_docs/000000.pcd.json – 000005.pcd.json — Exported 3D cuboid coordinates, dimensions, and rotation matrices per frame.
