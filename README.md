@@ -1,4 +1,4 @@
-#3D LiDAR Point Cloud Object Annotation & QA Benchmark (CVAT)
+## 3D LiDAR Point Cloud Object Annotation & QA Benchmark (CVAT)
 
 A structured 3D Spatial Data Annotation & Quality Assurance (QA) project executed in CVAT (Computer Vision Annotation Tool) using real 64-beam Velodyne LiDAR street scans from the KITTI Autonomous Driving Benchmark.
 
