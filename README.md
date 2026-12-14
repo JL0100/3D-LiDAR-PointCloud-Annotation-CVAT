@@ -6,7 +6,7 @@ Project Scope & Deliverables
 
 * **Annotation Platform: CVAT 3D Point Cloud Workspace (Top, Side, Front, and 3D Perspective orthogonal projections)**
 * **Dataset Source: KITTI Velodyne LiDAR Street Scans (000000.pcd – 000005.pcd, 6 sequential frames)**
-* **Export Format: Supervisely 3D Point Cloud JSON (meta.json, key_id_map.json, and per-frame 9-DOF cuboid annotations in annotation_docs/.pcd.json)**
+* **Export Format: Supervisely 3D Point Cloud JSON (meta.json, key_id_map.json, and per-frame 9-DOF cuboid annotations in annotation_docs/*.pcd.json)**
 * **Target Taxonomy: Car, Pedestrian, Cyclist, Van**
 
 3D Annotation & QA Standards Applied
