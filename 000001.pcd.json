@@ -1,0 +1,89 @@
+{
+  "description": "",
+  "key": "bce7d534-51ad-402c-af99-c9d12b5ccc7f",
+  "tags": [
+    {
+      "key": "35c664b6-3c00-487e-8e2e-eac53f1aa64c",
+      "name": "name",
+      "value": "jervin",
+      "labelerLogin": "",
+      "createdAt": "2026-12-14 10:34:39.665549+00:00",
+      "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+    },
+    {
+      "key": "1b10b9ae-e082-4abd-b31f-d08a3708cb06",
+      "name": "labels",
+      "value": [
+        {
+          "label_id": 0,
+          "name": "Vehicle",
+          "color": "#10a0c0",
+          "type": "any"
+        },
+        {
+          "label_id": 1,
+          "name": "Pedestrian",
+          "color": "#80e060",
+          "type": "any"
+        },
+        {
+          "label_id": 2,
+          "name": "Cyclist",
+          "color": "#40a040",
+          "type": "any"
+        }
+      ],
+      "labelerLogin": "",
+      "createdAt": "2026-12-14 10:34:39.665549+00:00",
+      "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+    }
+  ],
+  "objects": [
+    {
+      "key": "eb9e8b1b-5736-4a64-9687-d320f4712cc8",
+      "classTitle": "Vehicle",
+      "tags": [
+        {
+          "key": "57718f91-ca2a-4006-b782-f0db2aea5815",
+          "name": "occluded",
+          "value": "false",
+          "labelerLogin": "",
+          "createdAt": "2026-12-14 10:34:39.665549+00:00",
+          "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+        }
+      ],
+      "objects": [],
+      "figures": [],
+      "labelerLogin": "",
+      "createdAt": "2026-12-14 10:34:39.665549+00:00",
+      "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+    }
+  ],
+  "figures": [
+    {
+      "key": "687aca42-3c4e-4fa8-87a2-544c558a1c4f",
+      "objectKey": "eb9e8b1b-5736-4a64-9687-d320f4712cc8",
+      "geometryType": "cuboid_3d",
+      "geometry": {
+        "position": {
+          "x": -11.07,
+          "y": -0.46,
+          "z": -1.06
+        },
+        "rotation": {
+          "x": 0.0,
+          "y": -0.04,
+          "z": 0.0
+        },
+        "dimensions": {
+          "x": 3.57,
+          "y": 1.78,
+          "z": 1.63
+        }
+      },
+      "labelerLogin": "",
+      "createdAt": "2026-12-14 10:34:39.665549+00:00",
+      "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+    }
+  ]
+}
