@@ -1,0 +1,265 @@
+{
+  "description": "",
+  "key": "f78ddf88-3be2-44ca-82b0-4d5e3e900f76",
+  "tags": [
+    {
+      "key": "9d3ce154-365a-4119-8863-48ae699555f8",
+      "name": "name",
+      "value": "jervin",
+      "labelerLogin": "",
+      "createdAt": "2026-12-14 10:34:39.665549+00:00",
+      "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+    },
+    {
+      "key": "9a550b79-9e25-486a-82e6-436ab8a0a437",
+      "name": "labels",
+      "value": [
+        {
+          "label_id": 0,
+          "name": "Vehicle",
+          "color": "#10a0c0",
+          "type": "any"
+        },
+        {
+          "label_id": 1,
+          "name": "Pedestrian",
+          "color": "#80e060",
+          "type": "any"
+        },
+        {
+          "label_id": 2,
+          "name": "Cyclist",
+          "color": "#40a040",
+          "type": "any"
+        }
+      ],
+      "labelerLogin": "",
+      "createdAt": "2026-12-14 10:34:39.665549+00:00",
+      "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+    }
+  ],
+  "objects": [
+    {
+      "key": "eb9e8b1b-5736-4a64-9687-d320f4712cc8",
+      "classTitle": "Vehicle",
+      "tags": [
+        {
+          "key": "adb84f3f-f77c-4eef-a32b-49358f311806",
+          "name": "occluded",
+          "value": "false",
+          "labelerLogin": "",
+          "createdAt": "2026-12-14 10:34:39.665549+00:00",
+          "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+        }
+      ],
+      "objects": [],
+      "figures": [],
+      "labelerLogin": "",
+      "createdAt": "2026-12-14 10:34:39.665549+00:00",
+      "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+    },
+    {
+      "key": "2dc0f38d-4f0b-4aae-b3f6-44e6e197cb26",
+      "classTitle": "Vehicle",
+      "tags": [
+        {
+          "key": "aa803736-8a25-4a39-af31-71ecab97983f",
+          "name": "occluded",
+          "value": "false",
+          "labelerLogin": "",
+          "createdAt": "2026-12-14 10:34:39.665549+00:00",
+          "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+        }
+      ],
+      "objects": [],
+      "figures": [],
+      "labelerLogin": "",
+      "createdAt": "2026-12-14 10:34:39.665549+00:00",
+      "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+    },
+    {
+      "key": "cb147444-d12b-4667-aa4e-335fc02fb7c3",
+      "classTitle": "Vehicle",
+      "tags": [
+        {
+          "key": "025466fa-1663-4e9f-afb2-797a144dae29",
+          "name": "occluded",
+          "value": "false",
+          "labelerLogin": "",
+          "createdAt": "2026-12-14 10:34:39.665549+00:00",
+          "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+        }
+      ],
+      "objects": [],
+      "figures": [],
+      "labelerLogin": "",
+      "createdAt": "2026-12-14 10:34:39.665549+00:00",
+      "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+    },
+    {
+      "key": "e22c2e9a-ef34-4eb4-baa1-3942a4e60f96",
+      "classTitle": "Vehicle",
+      "tags": [
+        {
+          "key": "e083744c-6999-4903-ad37-bfed406a987b",
+          "name": "occluded",
+          "value": "false",
+          "labelerLogin": "",
+          "createdAt": "2026-12-14 10:34:39.665549+00:00",
+          "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+        }
+      ],
+      "objects": [],
+      "figures": [],
+      "labelerLogin": "",
+      "createdAt": "2026-12-14 10:34:39.665549+00:00",
+      "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+    },
+    {
+      "key": "5d58952f-9735-4c06-a362-92819f2f31e6",
+      "classTitle": "Cyclist",
+      "tags": [
+        {
+          "key": "7e926c83-cb4e-4baa-97a3-562003903c84",
+          "name": "occluded",
+          "value": "false",
+          "labelerLogin": "",
+          "createdAt": "2026-12-14 10:34:39.665549+00:00",
+          "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+        }
+      ],
+      "objects": [],
+      "figures": [],
+      "labelerLogin": "",
+      "createdAt": "2026-12-14 10:34:39.665549+00:00",
+      "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+    }
+  ],
+  "figures": [
+    {
+      "key": "bf56d53d-549d-471b-a975-1e555e2623b5",
+      "objectKey": "eb9e8b1b-5736-4a64-9687-d320f4712cc8",
+      "geometryType": "cuboid_3d",
+      "geometry": {
+        "position": {
+          "x": -14.4,
+          "y": -2.86,
+          "z": -1.21
+        },
+        "rotation": {
+          "x": -0.0,
+          "y": -0.04,
+          "z": -0.02
+        },
+        "dimensions": {
+          "x": 3.57,
+          "y": 2.22,
+          "z": 1.63
+        }
+      },
+      "labelerLogin": "",
+      "createdAt": "2026-12-14 10:34:39.665549+00:00",
+      "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+    },
+    {
+      "key": "a02a15fc-ca67-44c2-8e98-9da4c64a3628",
+      "objectKey": "2dc0f38d-4f0b-4aae-b3f6-44e6e197cb26",
+      "geometryType": "cuboid_3d",
+      "geometry": {
+        "position": {
+          "x": -17.55,
+          "y": 2.57,
+          "z": -1.12
+        },
+        "rotation": {
+          "x": -0.0,
+          "y": -0.04,
+          "z": -0.02
+        },
+        "dimensions": {
+          "x": 4.09,
+          "y": 2.07,
+          "z": 1.66
+        }
+      },
+      "labelerLogin": "",
+      "createdAt": "2026-12-14 10:34:39.665549+00:00",
+      "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+    },
+    {
+      "key": "73fbce4e-ba1d-487a-959e-167fabccf419",
+      "objectKey": "cb147444-d12b-4667-aa4e-335fc02fb7c3",
+      "geometryType": "cuboid_3d",
+      "geometry": {
+        "position": {
+          "x": 16.24,
+          "y": 16.31,
+          "z": -1.02
+        },
+        "rotation": {
+          "x": -0.0,
+          "y": -0.04,
+          "z": -0.02
+        },
+        "dimensions": {
+          "x": 4.51,
+          "y": 2.07,
+          "z": 1.5
+        }
+      },
+      "labelerLogin": "",
+      "createdAt": "2026-12-14 10:34:39.665549+00:00",
+      "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+    },
+    {
+      "key": "5030f544-8d0b-4c75-b312-0869496252d4",
+      "objectKey": "e22c2e9a-ef34-4eb4-baa1-3942a4e60f96",
+      "geometryType": "cuboid_3d",
+      "geometry": {
+        "position": {
+          "x": 38.58,
+          "y": 15.81,
+          "z": -1.07
+        },
+        "rotation": {
+          "x": -0.0,
+          "y": -0.04,
+          "z": -0.02
+        },
+        "dimensions": {
+          "x": 4.51,
+          "y": 2.07,
+          "z": 1.5
+        }
+      },
+      "labelerLogin": "",
+      "createdAt": "2026-12-14 10:34:39.665549+00:00",
+      "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+    },
+    {
+      "key": "6bc4f8f4-4ebc-44a0-8f43-cf5e152562ef",
+      "objectKey": "5d58952f-9735-4c06-a362-92819f2f31e6",
+      "geometryType": "cuboid_3d",
+      "geometry": {
+        "position": {
+          "x": 6.67,
+          "y": -5.92,
+          "z": -0.65
+        },
+        "rotation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "dimensions": {
+          "x": 1.72,
+          "y": 1.0,
+          "z": 1.81
+        }
+      },
+      "labelerLogin": "",
+      "createdAt": "2026-12-14 10:34:39.665549+00:00",
+      "updatedAt": "2026-12-14 16:12:44.470722+00:00"
+    }
+  ]
+}
